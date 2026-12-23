@@ -1,42 +1,13 @@
-# Eagle Website Prototype
+# Eagle's website
 
-Static website for the free Eagle Mac cleanup app.
-
-## Local Preview
+The page at [eagle.nareshsilla.com](https://eagle.nareshsilla.com). It is plain HTML, CSS and JavaScript with no build step.
 
 ```bash
 python3 -m http.server 4173 -d site
 ```
 
-Open `http://127.0.0.1:4173/`.
+- `land.js` draws the example Mac as fields seen from above, and flies the eagle over them. The list `MAC` at the top holds everything on that example Mac. `job` says which of the app's four cleanups would take it, and `safe` marks what Eagle never touches.
+- `page.js` runs the plan beside it. The four cleanups, and which of them are ticked at first, are the ones in the app (`guidedCleanupTools` in `app/Eagle/Sources/Eagle/AppModel.swift`). When they change in the app, change them here and in `index.html`.
+- `downloads/Eagle-preview.dmg` is the app. Replace it to publish a new version.
 
-To tune the live website screenshot boxes, open:
-
-```text
-http://127.0.0.1:4173/?boxes=1
-```
-
-The short form `http://127.0.0.1:4173/?box=1` works too.
-
-The boxes appear directly around the real homepage images. Drag the label to move a box, resize from any side or corner, then copy the printed values.
-
-## Configure Links
-
-Edit `config.js`:
-
-```js
-window.EAGLE_CONFIG = {
-  supportUrl: "https://buymeachai.ezee.li/nareshsilla",
-  downloadUrl: "/downloads/Eagle-preview.dmg"
-};
-```
-
-The current `supportUrl` points to Buy Me A Chai. The current `downloadUrl` points to the ad-hoc signed preview DMG served by Vercel from `site/downloads/`.
-
-## Vercel
-
-Import the repository into Vercel and keep the project root directory as the repository root.
-
-No build command is required. The root `vercel.json` tells Vercel to serve the plain static website from `site/`.
-
-For download tracking, set `downloadUrl` to `/api/download` and configure `EAGLE_DOWNLOAD_URL` in Vercel after an external signed archive is hosted.
+Vercel serves this folder. The root `vercel.json` points to it. To count downloads, link the buttons to `/api/download` and set the address of the file in Vercel, as `VERCEL_DEPLOY.md` describes.

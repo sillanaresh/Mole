@@ -2,184 +2,107 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Eagle · Clean up your Mac safely</title>
-  <meta name="description" content="Eagle is a free Mac app that helps you clean caches, remove old installers, uninstall apps, find large files, and choose what to delete before anything changes.">
-  <meta property="og:title" content="Eagle · Clean up your Mac safely">
-  <meta property="og:description" content="Find junk, review the plan, and clean only what you approve. Free to download and runs on your Mac.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Eagle: clean your Mac without guesswork</title>
+  <meta name="description" content="Eagle is a free Mac app that finds caches, old installers, app leftovers and large files. It shows you the plan first and deletes nothing until you approve it.">
+  <link rel="canonical" href="https://eagle.nareshsilla.com/">
+  <meta property="og:title" content="Eagle: clean your Mac without guesswork">
+  <meta property="og:description" content="It scans first, shows you the plan, and deletes nothing until you approve it. Free, and it runs on your Mac.">
+  <meta property="og:image" content="https://eagle.nareshsilla.com/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://eagle.nareshsilla.com/">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#101413">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/png" href="./assets/eagle-icon.png?v=2">
-  <link rel="apple-touch-icon" href="./assets/eagle-icon.png?v=2">
-  <link rel="stylesheet" href="./tokens.css">
-  <link rel="stylesheet" href="./styles.css">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f3f7fd" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#07122b" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="modulepreload" href="/page.js">
+  <link rel="modulepreload" href="/land.js">
+  <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="topbar terminal-nav" data-nav>
-    <div class="terminal-line">
-      <span class="prompt" aria-hidden="true">&gt;</span>
-      <a class="brand" href="#" aria-label="Eagle home">
-        <img class="brand-mark" src="./assets/eagle-icon.png?v=2" width="32" height="32" alt="" aria-hidden="true">
-        <span>eagle</span>
-      </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#how">--how</a>
-        <a href="#tools">--tools</a>
-        <a href="#safety">--safety</a>
-        <a href="#faq">--faq</a>
-      </nav>
-      <a class="button small" href="/downloads/Eagle-preview.dmg" download="Eagle-preview.dmg" data-download-link>--download</a>
-      <span class="caret" aria-hidden="true">▮</span>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy-block">
-        <p class="eyebrow">Free Mac app · runs on your Mac · asks before deleting</p>
-        <h1 id="hero-title">Clean your Mac without guesswork.</h1>
-        <p class="hero-copy">Eagle finds caches, old installers, app leftovers, build clutter, and large folders. You see the plan first, then choose what to clean.</p>
-        <div class="hero-actions" id="download">
-          <a class="button primary" href="/downloads/Eagle-preview.dmg" download="Eagle-preview.dmg" data-download-link>Download for Mac</a>
-          <a class="chai-button" href="https://buymeachai.ezee.li/nareshsilla" target="_blank" rel="noopener noreferrer" data-support-link hidden><img src="https://buymeachai.ezee.li/assets/images/buymeachai-button.png" alt="Buy Me A Chai" width="200" height="48"></a>
-        </div>
-        <div class="install-strip">
-          <p class="download-note" data-download-note>Unsigned preview: I do not have a paid Apple Developer ID yet. Open the DMG, drag Eagle to Applications, open Eagle once, click Done if macOS blocks it, then go to System Settings &gt; Privacy &amp; Security &gt; Open Anyway.</p>
-        </div>
-      </div>
-
-      <div class="hero-visual">
-        <div class="hero-shot" data-box-target="hero">
-          <img src="./assets/app-dashboard.png" width="2168" height="1512" alt="Eagle dashboard showing a simple cleanup scan and cleanup tools" loading="eager">
-        </div>
-      </div>
-    </section>
-
-    <section class="proof-band" aria-label="Eagle highlights">
-      <div><strong>0</strong><span>forced payments</span></div>
-      <div><strong>7</strong><span>cleanup tools</span></div>
-      <div><strong>100%</strong><span>asks before deleting</span></div>
-    </section>
-
-    <section class="section how" id="how" aria-labelledby="how-title">
-      <div class="section-heading">
-        <p class="eyebrow">How it works</p>
-        <h2 id="how-title">Scan first. Decide second. Clean last.</h2>
-      </div>
-      <div class="steps">
-        <article>
-          <span>01</span>
-          <h3>Scan your Mac</h3>
-          <p>Eagle checks common places where clutter builds up, including caches, logs, installers, project folders, and large files.</p>
-        </article>
-        <article>
-          <span>02</span>
-          <h3>Review the plan</h3>
-          <p>Suggested cleanup is checked for you. Bigger choices stay optional until you select them yourself.</p>
-        </article>
-        <article>
-          <span>03</span>
-          <h3>Clean with approval</h3>
-          <p>Nothing is deleted from a scan alone. Eagle waits until you confirm what should run.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section tools" id="tools" aria-labelledby="tools-title">
-      <div class="tools-layout">
-        <div class="tour-shell sidebar-shell" data-box-target="sidebar">
-          <img class="app-screenshot" src="./assets/app-sidebar.png" width="546" height="798" alt="Eagle sidebar with cleanup tools" loading="lazy">
-        </div>
-        <div>
-          <p class="eyebrow">What it cleans</p>
-          <h2 id="tools-title">One simple scan, plus tools when you want control.</h2>
-          <p class="section-lede">Start with Simple cleanup, or open a specific tool for one job. Either way, Eagle shows what it found before it changes anything.</p>
-        </div>
-      </div>
-
-      <div class="tool-grid">
-        <article><span>Clean</span><p>Caches, logs, temporary files, browser clutter, and build leftovers.</p></article>
-        <article><span>Uninstall</span><p>Apps and the extra files they leave behind.</p></article>
-        <article><span>Optimize</span><p>Basic Mac maintenance such as DNS, logs, indexes, and service refreshes.</p></article>
-        <article><span>Analyze</span><p>Large folders and files so you can see where storage is going.</p></article>
-        <article><span>Status</span><p>Memory, CPU, disk, battery, uptime, and overall Mac health.</p></article>
-        <article><span>Project Cleanup</span><p>Build folders and dependency caches inside development projects.</p></article>
-        <article><span>Installer Cleanup</span><p>Old DMGs, PKGs, ZIPs, and duplicate installer downloads.</p></article>
-      </div>
-    </section>
-
-    <section class="section safety" id="safety" aria-labelledby="safety-title">
-      <div class="section-heading">
-        <p class="eyebrow">Safety</p>
-        <h2 id="safety-title">Made for cleanup you can understand.</h2>
-        <p class="section-lede">Eagle is designed to be useful without being sneaky. It keeps sensitive places protected and keeps the decision in your hands.</p>
-      </div>
-      <div class="safety-grid">
-        <article><strong>Runs on your Mac</strong><p>Eagle does not upload your documents, file names, browser history, or cleanup list.</p></article>
-        <article><strong>Shows before deleting</strong><p>A scan only reports what Eagle found. Cleanup starts only after you confirm.</p></article>
-        <article><strong>Skips sensitive places</strong><p>System folders, passwords, iCloud data, keychains, messages, and protected app data are left alone.</p></article>
-        <article><strong>Keeps a history</strong><p>After cleanup, Eagle saves what ran and whether anything failed, so you can check later.</p></article>
-      </div>
-    </section>
-
-    <section class="section install" aria-labelledby="install-title">
+  <main>
+    <header>
+      <img src="/assets/icon.webp" width="96" height="96" alt="Eagle" fetchpriority="high">
       <div>
-        <p class="eyebrow">Install note</p>
-        <h2 id="install-title">Unsigned for now, still usable today.</h2>
+        <h1>Clean your Mac without guesswork.</h1>
+        <p>Eagle finds caches, old installers, app leftovers and large folders. You see the plan first, then choose what to clean.</p>
       </div>
+      <div class="get">
+        <a class="button" href="/downloads/Eagle-preview.dmg" download>Download for Mac</a>
+        <p>Free, for Macs with Apple silicon and macOS 13 or later</p>
+      </div>
+    </header>
+
+    <section class="demo" aria-label="Try Eagle on an example Mac">
+      <div id="land">
+        <canvas id="ground" aria-hidden="true"></canvas>
+        <canvas id="sky" role="img" aria-label="An example Mac seen from above, as fields. An eagle flies over it, and the fields that could be cleaned turn gold."></canvas>
+        <p id="tip" aria-hidden="true" hidden></p>
+      </div>
+      <form id="plan" data-state="scanning">
+        <h2 aria-live="polite">Scanning</h2>
+        <p id="says">Eagle is looking. Nothing changes yet.</p>
+        <label><input type="checkbox" value="everyday" checked><span><b>Everyday cleanup</b> Caches, logs and temporary files</span><i>13.8 GB</i></label>
+        <label><input type="checkbox" value="maintenance" checked><span><b>Mac maintenance</b> DNS, indexes and services</span></label>
+        <label><input type="checkbox" value="projects"><span><b>Project cleanup</b> Build folders and package caches</span><i>13.5 GB</i></label>
+        <label><input type="checkbox" value="installers"><span><b>Installer cleanup</b> Old DMGs, PKGs and ZIPs</span><i>9.5 GB</i></label>
+        <button type="button" id="go" class="button" disabled>Scanning</button>
+        <p class="note">This is an example, not your Mac. The app offers the same four cleanups.</p>
+      </form>
+    </section>
+
+    <section class="app">
+      <figure><img src="/assets/app.webp" width="1440" height="1004" loading="lazy" alt="The Eagle app on a Mac. Its first screen offers one simple cleanup, with seven tools beside it."></figure>
+      <div>
+        <h2>One simple scan, or one tool at a time</h2>
+        <dl>
+          <div><dt>Clean</dt><dd>Caches, logs, temporary files and browser clutter</dd></div>
+          <div><dt>Uninstall</dt><dd>An app and the extra files it leaves behind</dd></div>
+          <div><dt>Optimize</dt><dd>Basic maintenance, such as DNS, logs and indexes</dd></div>
+          <div><dt>Analyze</dt><dd>Large folders, so you can see where your storage goes</dd></div>
+          <div><dt>Status</dt><dd>Memory, processor, disk, battery and overall health</dd></div>
+          <div><dt>Project Cleanup</dt><dd>Build folders and package caches in your code</dd></div>
+          <div><dt>Installer Cleanup</dt><dd>Old and duplicate installer downloads</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="trust">
+      <h2>What it will not do</h2>
+      <ul>
+        <li><b>It never deletes from a scan.</b> Cleaning starts only after you confirm, and Eagle keeps a record of what ran.</li>
+        <li><b>It leaves private things alone.</b> System folders, passwords, keychains, messages and iCloud data are skipped.</li>
+        <li><b>It sends nothing away.</b> Your documents, file names and cleanup list stay on your Mac.</li>
+      </ul>
+    </section>
+
+    <section class="install" id="install">
+      <h2>Opening it the first time</h2>
+      <p>I do not have a paid Apple Developer ID yet, so your Mac stops Eagle once and asks you to allow it.</p>
       <ol>
-        <li>Open the downloaded DMG. If your browser gives you a ZIP first, unzip it.</li>
-        <li>Drag Eagle.app into Applications.</li>
-        <li>Open Eagle from Applications. If macOS blocks it, click Done.</li>
-        <li>Open System Settings, Privacy &amp; Security, then choose Open Anyway for Eagle.</li>
+        <li>Open the download and drag Eagle to Applications.</li>
+        <li>Open Eagle. When your Mac blocks it, click <b>Done</b>.</li>
+        <li>In System Settings, open <b>Privacy &amp; Security</b> and click <b>Open Anyway</b>.</li>
       </ol>
+      <a class="button" href="/downloads/Eagle-preview.dmg" download>Download for Mac</a>
     </section>
 
-    <section class="section attribution" aria-labelledby="oss-title">
-      <div>
-        <p class="eyebrow">Open source base</p>
-        <h2 id="oss-title">Powered by trusted cleanup work.</h2>
-      </div>
-      <p>Eagle uses the open-source Mole cleanup project by Tw93 and contributors under the MIT license. Attribution and license details are included with the app.</p>
-      <a class="text-link" href="https://github.com/tw93/mole" target="_blank" rel="noopener">View Mole on GitHub</a>
-    </section>
-
-    <section class="section faq" id="faq" aria-labelledby="faq-title">
-      <p class="eyebrow">Questions</p>
-      <h2 id="faq-title">Straight answers.</h2>
-      <div class="faq-list">
-        <details open>
-          <summary>Is Eagle free?</summary>
-          <p>Yes. Eagle is free to download and use. Support is optional and does not unlock or block any feature.</p>
-        </details>
-        <details>
-          <summary>Do I need to know the command line?</summary>
-          <p>No. Eagle is a normal Mac app. The command-line cleanup engine is included underneath, but you do not need to use Terminal.</p>
-        </details>
-        <details>
-          <summary>Will it run without Full Disk Access?</summary>
-          <p>Yes, but some folders may be skipped. If Eagle needs more access later, it should explain why before asking.</p>
-        </details>
-      </div>
+    <section class="asks">
+      <h2>Questions</h2>
+      <details><summary>Is Eagle free?</summary><p>Yes, all of it. If you like it, you can <a href="https://buymeachai.ezee.li/nareshsilla">buy me a chai</a>, and that unlocks nothing.</p></details>
+      <details><summary>Do I need to know Terminal?</summary><p>No. Eagle is a normal Mac app. The cleaning engine inside it is a command-line tool, but you never have to use it.</p></details>
+      <details><summary>Does it work without Full Disk Access?</summary><p>Yes, but it may skip some folders.</p></details>
+      <details><summary>What does the cleaning?</summary><p>Eagle uses the engine of <a href="https://github.com/tw93/mole">Mole</a>, an open-source Mac cleaner by Tw93 and contributors, under the MIT license. The license comes with the app.</p></details>
     </section>
   </main>
-
-  <footer class="footer">
-    <p><strong>eagle-site</strong> / local Mac cleanup app / MIT-licensed Mole base / unsigned preview / download runs from this site / support optional via Buy Me A Chai.</p>
-    <div class="footer-links">
-      <a href="#tools">Tools</a>
-      <a href="#safety">Safety</a>
-      <a href="https://buymeachai.ezee.li/nareshsilla" target="_blank" rel="noopener noreferrer" data-support-link hidden>Buy Me A Chai</a>
-      <a href="https://github.com/tw93/mole" target="_blank" rel="noopener">Open-source base</a>
-    </div>
+  <footer>
+    <p>Made by <a href="https://nareshsilla.com/projects/eagle">Naresh Silla</a></p>
+    <p><a href="https://github.com/sillanaresh/Mole">Source code</a></p>
   </footer>
-
-  <script src="./config.js"></script>
-  <script src="./app.js"></script>
+  <script type="module" src="/page.js"></script>
 </body>
 </html>
